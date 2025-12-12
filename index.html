@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="theme.css" />
+
+    <title>Cìtìes Flights and Hotels</title>
+  </head>
+  <body class="bg-[var(--bg)]">
+    <header class="brd flex justify-center">
+      <img src="assets/images/logo_cìtìes.png" alt="logo cìtìes" class="h-24 brd" />
+    </header>
+    <main class="flex flex-col min-h-[1000px] p-5 gap-6">
+        <div class="flex-1 flex flex-col bg-[var(--bg-secondary)] rounded-md p-4">
+            <div class="">
+                <h1>Gestione Hotel e prenotazioni</h1>
+            </div>
+            <div class="flex-1 flex brd mt-4 gap-8">
+                <div class="brd basis-[550px]">
+                    <h2>Crea una nuova prenotazione</h2>
+                    <div class="brd3 mt-3 flex flex-col gap-4">
+                        <div class=" flex gap-3 brd">
+                            <div class="flex-1 flex flex-col brd2">
+                                <label for="nameField">Nome</label>
+                                <input type="text" id="nameField" placeholder="Es. Edoardo Panfili">
+                            </div>
+                            <div class="max-w-32 w-full flex flex-col brd2">
+                                <label for="guestsField">Ospiti</label>
+                                <input type="number" id="guestsField" min="1" max="99" value="1">
+                            </div>
+                        </div>
+                        <div class=" flex gap-3 brd">
+                            <div class="flex-1 flex flex-col brd2">
+                                <label for="fromField">Partenza</label>
+                                <input type="date" id="fromField">
+                            </div>
+                            <div class="flex-1 flex flex-col  brd2">
+                                <label for="toField">Ritorno</label>
+                                <input type="date" id="toField" min="1">
+                            </div>
+                        </div>
+                        <div class="brd flex flex-col">
+                            <label for="cityField">Città</label>
+                            <input type="text" placeholder="Es. Rome">
+                        </div>
+                        <div class="brd flex mt-3">
+                            <button class="flex-1 font-bold">Prenota ora</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="brd flex-1">
+                    <h2>Tutte le prenotazioni</h2>
+                </div>
+                
+            </div>
+        </div>
+        <div class="flex-1 flex flex-col bg-[var(--bg-secondary)] rounded-md p-3">
+            <div class="">
+                <h1>Gestione voli</h1>
+            </div>
+            <div class=" flex-1">
+
+            </div>
+        </div>
+    </main>
+  </body>
+</html>

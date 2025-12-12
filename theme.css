@@ -1,0 +1,73 @@
+@font-face {
+  font-family: "Nunito";
+  src: url("assets/fonts/Nunito-VariableFont_wght.ttf");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+html,
+body {
+  font-family: "Nunito";
+  font-weight: 400;
+  height: 100vh;
+}
+
+:root {
+  --bg: #131522;
+  --bg-secondary: #171a29;
+  --text-color: white;
+  --primary: #05F26C;
+}
+
+body h1,
+body h2,
+body h3,
+body h4,
+body p,
+body label {
+  color: var(--text-color);
+}
+
+body h1 {
+  font-size: 1.9rem;
+  font-weight: 700;
+}
+body h2 {
+  font-weight: 500;
+  font-size: 1.6rem;
+}
+
+body label {
+    font-size: 1.1rem;
+}
+
+body input {
+    padding: 8px 8px;
+    border-radius: 8px;
+    font-size: 1.1rem;
+}
+
+body button {
+    padding: 12px 18px;
+    background: var(--primary);
+    border-radius: 8px;
+}
+
+
+
+/*
+
+.brd {
+  border: 1px solid red;
+}
+
+.brd2 {
+  border: 1px solid white;
+}
+
+.brd3 {
+  border: 1px solid green;
+}
+
+*/
