@@ -1,6 +1,6 @@
 @font-face {
   font-family: "Nunito";
-  src: url("assets/fonts/Nunito-VariableFont_wght.ttf");
+  src: url("../assets/fonts/Nunito-VariableFont_wght.ttf");
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
@@ -56,8 +56,6 @@ body button {
 
 
 
-/*
-
 .brd {
   border: 1px solid red;
 }
@@ -69,5 +67,3 @@ body button {
 .brd3 {
   border: 1px solid green;
 }
-
-*/
